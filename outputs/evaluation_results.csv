@@ -1,0 +1,11 @@
+question,faithfulness,answer_relevancy,context_precision,context_recall
+What are the company working hours?,1.0,0.0,1.0,0.52
+When is the lunch break?,1.0,0.8,1.0,0.48
+How should employees record attendance?,1.0,0.6,1.0,1.0
+How early should planned leave be requested?,0.8462,0.5714,0.8462,0.6471
+Who must approve work from home?,0.7692,0.8333,0.7692,0.4545
+Can employees share company passwords?,0.8889,0.8,0.8889,0.4211
+When should customer support requests be acknowledged?,1.0,0.8571,1.0,0.3448
+When must new employees complete security training?,1.0,0.8571,1.0,0.8125
+How often are performance reviews conducted?,1.0,0.3333,1.0,0.4211
+How soon must travel expenses be submitted?,1.0,0.7143,1.0,0.7391

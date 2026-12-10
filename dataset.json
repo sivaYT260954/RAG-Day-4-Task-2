@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What are the company working hours?",
+    "answer": "Employees work from 9:00 AM to 6:00 PM, Monday to Friday.",
+    "contexts": [
+      "Employees work from 9:00 AM to 6:00 PM, Monday to Friday. The lunch break is from 1:00 PM to 2:00 PM."
+    ],
+    "ground_truth": "Employees work from 9:00 AM to 6:00 PM, Monday to Friday.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "When is the lunch break?",
+    "answer": "The lunch break is from 1:00 PM to 2:00 PM.",
+    "contexts": [
+      "Employees work from 9:00 AM to 6:00 PM, Monday to Friday. The lunch break is from 1:00 PM to 2:00 PM."
+    ],
+    "ground_truth": "The lunch break is from 1:00 PM to 2:00 PM.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "How should employees record attendance?",
+    "answer": "Employees must record attendance using the company attendance system when they arrive and leave.",
+    "contexts": [
+      "Employees must record attendance using the company attendance system when they arrive and leave."
+    ],
+    "ground_truth": "Employees must use the company attendance system to record arrival and departure.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "How early should planned leave be requested?",
+    "answer": "Planned leave requests should be submitted at least three working days in advance.",
+    "contexts": [
+      "Employees should submit planned leave requests to their reporting manager at least three working days in advance."
+    ],
+    "ground_truth": "Planned leave should be requested at least three working days in advance.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "Who must approve work from home?",
+    "answer": "The reporting manager must approve work from home before the remote-work day.",
+    "contexts": [
+      "Employees may work from home only after receiving approval from their reporting manager. Approval should be obtained before the remote-work day."
+    ],
+    "ground_truth": "Work from home requires prior approval from the reporting manager.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "Can employees share company passwords?",
+    "answer": "No. Employees must not share company passwords with anyone.",
+    "contexts": [
+      "Employees must not share company passwords with anyone. Company files should be stored only in company-approved storage locations."
+    ],
+    "ground_truth": "Employees must never share company passwords.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "When should customer support requests be acknowledged?",
+    "answer": "Customer support requests should be acknowledged within one business day.",
+    "contexts": [
+      "Customer support requests should be acknowledged within one business day. The support team should record each request in the ticketing system and update the ticket when work is completed."
+    ],
+    "ground_truth": "Customer support requests must be acknowledged within one business day.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "When must new employees complete security training?",
+    "answer": "New employees must complete mandatory information-security training within their first 30 days.",
+    "contexts": [
+      "New employees must complete the mandatory information-security training within their first 30 days of employment."
+    ],
+    "ground_truth": "Mandatory information-security training must be completed within the first 30 days of employment.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "How often are performance reviews conducted?",
+    "answer": "Managers conduct employee performance reviews every six months.",
+    "contexts": [
+      "Managers conduct employee performance reviews every six months. Employees can discuss goals, progress and development needs during the review."
+    ],
+    "ground_truth": "Performance reviews take place every six months.",
+    "manual_faithfulness": 1.0
+  },
+  {
+    "question": "How soon must travel expenses be submitted?",
+    "answer": "Business travel expenses must be submitted with valid receipts within 10 calendar days after the trip ends.",
+    "contexts": [
+      "Business travel expenses must be submitted with valid receipts within 10 calendar days after the trip ends. Expenses require manager approval before reimbursement."
+    ],
+    "ground_truth": "Travel expenses with valid receipts must be submitted within 10 calendar days after the trip ends.",
+    "manual_faithfulness": 1.0
+  }
+]
